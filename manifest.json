@@ -1,14 +1,14 @@
 {
   "name": "Revenge Backup",
-  "description": "Version 3. Save your plugins, their settings, themes and fonts to a file, and restore them on another phone.",
+  "description": "Version 4. Save your plugins, their settings, themes and fonts to a file, and restore them on another phone.",
   "authors": [
     {
       "name": "me",
       "id": "0"
     }
   ],
-  "main": "v3.js",
-  "hash": "4b0d72b41eee523f53184337fc5c0bdeba036c92c3ae6800af5938b8dbf9315d",
+  "main": "v4.js",
+  "hash": "4c90882f71c3e16afb18def1595e55323fe91b5156fd82ea028b4e561146364f",
   "vendetta": {
     "icon": "DownloadIcon"
   }
